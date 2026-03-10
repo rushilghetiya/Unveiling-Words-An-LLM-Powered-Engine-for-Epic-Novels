@@ -1,0 +1,79 @@
+[
+  {
+    "book_id": "5a59b9cb5cb031ace0bff5a8957dd42d401e8809",
+    "file_name": "algernon-blackwood_john-silence-stories.epub",
+    "title": "Algernon-Blackwood John-Silence-Stories",
+    "created_at": "2025-10-26T21:32:55.739538Z",
+    "num_chunks": 575
+  },
+  {
+    "book_id": "da30f8126f30360adc844d66e66cc6222b79c1cd",
+    "file_name": "anonymous_gudrun_mary-pickering-nichols.epub",
+    "title": "Anonymous Gudrun Mary-Pickering-Nichols",
+    "created_at": "2025-10-26T21:32:56.730021Z",
+    "num_chunks": 413
+  },
+  {
+    "book_id": "fbc47394ca0749c993f465c7184ff1b0994310e4",
+    "file_name": "captain-charles-johnson_a-general-history-of-the-pirates.epub",
+    "title": "Captain-Charles-Johnson A-General-History-Of-The-Pirates",
+    "created_at": "2025-10-26T21:32:57.083689Z",
+    "num_chunks": 633
+  },
+  {
+    "book_id": "52f43bb294b9ec0de848774c9ad06fb557b0377b",
+    "file_name": "charles-robert-maturin_melmoth-the-wanderer.epub",
+    "title": "Charles-Robert-Maturin Melmoth-The-Wanderer",
+    "created_at": "2025-10-26T21:32:57.544278Z",
+    "num_chunks": 1196
+  },
+  {
+    "book_id": "86cd79c91d83b1a14b99b189098168ad32803711",
+    "file_name": "etsu-inagaki-sugimoto_a-daughter-of-the-samurai.epub",
+    "title": "Etsu-Inagaki-Sugimoto A-Daughter-Of-The-Samurai",
+    "created_at": "2025-10-26T21:32:57.802757Z",
+    "num_chunks": 480
+  },
+  {
+    "book_id": "89a43a91bc73a0e26a782b53ed84c40feb40113a",
+    "file_name": "john-rhode_the-murders-in-praed-street.epub",
+    "title": "John-Rhode The-Murders-In-Praed-Street",
+    "created_at": "2025-10-26T21:32:58.040395Z",
+    "num_chunks": 404
+  },
+  {
+    "book_id": "5b36e2962e2eacebe4f3912ebbe06c88f4c1b104",
+    "file_name": "mahatma-gandhi_the-story-of-my-experiments-with-truth_mahadev-desai.epub",
+    "title": "Mahatma-Gandhi The-Story-Of-My-Experiments-With-Truth Mahadev-Desai",
+    "created_at": "2025-10-26T21:32:58.579353Z",
+    "num_chunks": 876
+  },
+  {
+    "book_id": "c25879a7298636a9335dbf9a3c3ea91431b7ad98",
+    "file_name": "mark-twain_the-innocents-abroad.epub",
+    "title": "Mark-Twain The-Innocents-Abroad",
+    "created_at": "2025-10-26T21:32:59.046083Z",
+    "num_chunks": 969
+  },
+  {
+    "book_id": "81e1f689e70651c769bd37c031bac01b0e5d2b35",
+    "file_name": "okakura-kakuzo_the-book-of-tea.epub",
+    "title": "Okakura-Kakuzo The-Book-Of-Tea",
+    "created_at": "2025-10-26T21:32:59.165185Z",
+    "num_chunks": 95
+  },
+  {
+    "book_id": "8fc35ab5601922a19f28c3109588ef715fb60014",
+    "file_name": "w-somerset-maugham_on-a-chinese-screen.epub",
+    "title": "W-Somerset-Maugham On-A-Chinese-Screen",
+    "created_at": "2025-10-26T21:32:59.320543Z",
+    "num_chunks": 260
+  },
+  {
+    "book_id": "675ca31ba1409f243482c43744b648f9bcb73855",
+    "file_name": "william-shakespeare_the-tempest.epub",
+    "title": "William-Shakespeare The-Tempest",
+    "created_at": "2025-10-26T21:32:59.570680Z",
+    "num_chunks": 92
+  }
+]
